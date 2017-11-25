@@ -6,16 +6,21 @@ Here's the results of various [vttest](http://invisible-island.net/vttest/) test
 
 ## Cursor Movements
 
+Most of these are coming out OK right now.  The main remaining issue is handling 80/132 column modes.
+
 Screenshot|Comments
 ----------|--------
 ![Cursor Movements 1](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-1.png)
-![Cursor Movements 2](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-2.png)
+![Cursor Movements 2](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-2.png)|Need to handle switch to 132 column mode
 ![Cursor Movements 3](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-3.png)
 ![Cursor Movements 4](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-4.png)
 ![Cursor Movements 5](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-5.png)
 ![Cursor Movements 6](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-cursor-6.png)
 
 ## Screen Features
+
+Here as well you can see it's not handling 132 column mode yet.
+The screenshots don't show it, but blinking is working.
 
 Screenshot|Comments
 ----------|--------
@@ -39,11 +44,22 @@ Screenshot|Comments
 
 TODO
 
+Screenshot|Comments
+----------|--------
+![Character Sets 1](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-character-sets-1.png)
 
 ## Double-Sized Characters
 
 TODO
 
+Screenshot|Comments
+----------|--------
+![Double Size 1](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-1.png)
+![Double Size 2](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-2.png)
+![Double Size 3](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-3.png)
+![Double Size 4](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-4.png)
+![Double Size 5](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-5.png)
+![Double Size 6](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-double-size-6.png)
 
 ## Keyboard
 
