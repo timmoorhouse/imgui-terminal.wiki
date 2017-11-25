@@ -8,8 +8,9 @@ Here's the results of various [vttest](http://invisible-island.net/vttest/) test
 
 TODO
 
+![Cursor Movements 1](https://github.com/timmoorhouse/imgui-terminal/doc/vttest/vttest-cursor-1.png)
 
-
+![Cursor Movements 1](imgui-terminal/doc/vttest/vttest-cursor-1.png)
 
 ## Screen Features
 
