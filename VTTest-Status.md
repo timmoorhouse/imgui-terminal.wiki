@@ -46,7 +46,7 @@ TODO
 
 Screenshot|Comments
 ----------|--------
-![Character Sets 1](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-character-sets-1.png)
+![Character Sets 1](https://github.com/timmoorhouse/imgui-terminal/blob/master/doc/vttest/vttest-character-set-1.png)
 
 ## Double-Sized Characters
 
